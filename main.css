@@ -1,0 +1,35 @@
+body {
+    background-color: dimgrey;
+}
+
+p {
+    font-family: Verdana, sans-serif;
+    font-size: 20px;
+}
+
+a {
+    font-family: Verdana, sans-serif;
+    font-size: 20px;
+}
+
+.classContainer {
+    display: inline-block;
+    border-radius: 7px;
+    background-color:slategrey;
+}
+
+.classHeadingContainer {
+    display: flex;
+    flex-direction: row;
+    margin: 5px;
+    margin-left: 10px;
+}
+
+.classHeadingContainer p {
+    margin: 10px;
+}
+
+.classHeadingContainer a {
+    margin: 5px;
+    align-self: center;
+}

@@ -1,0 +1,41 @@
+{
+    "classes": [
+        {
+            "signature": "public abstract class Content implements Comparable<Content>",
+            "attributes":  [
+                {"signature": "public short id"},
+                {"signature": "public ModContentInfo minfo"},
+                {"signature": "public boolean removed"}
+            ],
+            "methods": [
+                {"signature": "public Content()"},
+                {"signature": "public abstract ContentType getContentType()"},
+                {"signature": "public void removeContent()"},
+                {"signature": "public void init()"},
+                {"signature": "public void postInit()"},
+                {"signature": "public void afterPatch()"},
+                {"signature": "public void load()"},
+                {"signature": "public void loadIcon()"},
+                {"signature": "public boolean hasErrored()"},
+                {"signature": "public boolean isVanilla()"},
+                {"signature": "public boolean isModded()"},
+                {"signature": "public boolean isPatchContent()"},
+                {"signature": "public int compareTo(Content c)"},
+                {"signature": "public String toString()"},
+                {
+                    "signature": "public static class ModContentInfo",
+                    "attributes": [
+                        {"signature": "public Mods.LoadedMod mod"},
+                        {"signature": "public Fi sourceFile"},
+                        {"signature": "public String error"},
+                        {"signature": "public Throwable baseError"},
+                        {"signature": "public ContentAsset asset"}
+                    ],
+                    "methods": [
+                        "public ModContentInfo()"
+                    ]
+                }
+            ]
+        }
+    ]
+}
