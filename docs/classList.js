@@ -1,8 +1,23 @@
-let classes = JSON.parse(FileReader.readAsText("./classes.json")).classes;
+fetch("./classes.json")
+    .then(response => {
+        if (!response.ok) {
+            throw new Error(`Could not load classes.json: ${response.status}`);
+        }
+        return response.json();
+    })
+    .then(data => {
+        if (!Array.isArray(data.classes)) {
+            throw new Error("classes.json must contain a classes array");
+        }
 
-for (let index = 0; index < classes.length; index++) {
-    createClassObject(classes[index])
-}
+        data.classes.forEach(classInfo => {
+            if (!classInfo || typeof classInfo.signature !== "string") {
+                throw new Error("Each class must have a signature");
+            }
+            createClassObject(classInfo.signature);
+        });
+    })
+    .catch(error => console.error("Failed to load class list:", error));
 
 function createClassObject(signature) {
     const classMatch = signature.match(/\bclass\s+([A-Za-z_$][\w$]*)/);
