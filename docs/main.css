@@ -1,5 +1,7 @@
 body {
-    background-color: dimgrey;
+    background-color: rgb(95, 108, 121);
+    display: flex;
+    flex-direction: column;
 }
 
 p {
@@ -13,16 +15,17 @@ a {
 }
 
 .classContainer {
-    display: inline-block;
+    display: inline-flex;
+    flex-direction: column;
     border-radius: 7px;
     background-color:slategrey;
+    margin: 5px;
 }
 
 .classHeadingContainer {
     display: flex;
     flex-direction: row;
     margin: 5px;
-    margin-left: 10px;
 }
 
 .classHeadingContainer p {
@@ -30,6 +33,47 @@ a {
 }
 
 .classHeadingContainer a {
+    align-self: center;
+}
+
+.attributeContainer {
+    display: inline-block;
+    border-radius: 7px;
+    background-color: rgb(128, 146, 165);
+    margin: 10px;
+}
+
+.attributeHeadingContainer {
+    display: flex;
+    flex-direction: row;
     margin: 5px;
+}
+
+.attributeHeadingContainer p {
+    margin: 10px;
+}
+
+.attributeHeadingContainer a {
+    align-self: center;
+}
+
+.methodContainer {
+    display: inline-block;
+    border-radius: 7px;
+    background-color: rgb(128, 146, 165);
+    margin: 10px;
+}
+
+.methodHeadingContainer {
+    display: flex;
+    flex-direction: row;
+    margin: 5px;
+}
+
+.methodHeadingContainer p {
+    margin: 10px;
+}
+
+.methodHeadingContainer a {
     align-self: center;
 }
